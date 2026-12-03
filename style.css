@@ -1,7 +1,12 @@
 
 /* Google Font */
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+/* SMOOTH SCROLLING */
 
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
 /* Global Reset */
 * {
     margin: 0;
@@ -572,6 +577,17 @@ body {
     font-size: 65px;
 }
 
+.project-image {
+    height: 200px;
+    overflow: hidden;
+}
+
+.project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
 .project-content {
     padding: 28px;
 }
@@ -1043,5 +1059,361 @@ body {
 
 .footer-bottom a:hover {
     color: #FFFFFF;
+}
+
+
+
+
+
+
+
+
+
+
+
+/* RESPONSIVE NAVBAR */
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    border: none;
+    color: #171717;
+    font-size: 23px;
+    cursor: pointer;
+}
+
+.navbar {
+    position: relative;
+}
+
+/* TABLET AND MOBILE */
+
+@media (max-width: 992px) {
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: calc(100% + 10px);
+        right: 0;
+        left: auto;
+        width: 200px;
+        padding: 20px;
+        background: #FFFFFF;
+        border-radius: 15px;
+        box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+        z-index: 1000;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links a.active::after {
+        bottom: -8px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 576px) {
+
+    .header {
+        padding: 15px 5%;
+    }
+
+    .navbar {
+        padding: 14px 20px;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .cv-btn {
+        display: none;
+    }
+}
+
+
+
+/* RESPONSIVE HERO SECTION */
+
+@media (max-width: 992px) {
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+        padding: 60px 7%;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero-image {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+
+    /* Center Hero Buttons and Social Icons on Mobile */
+
+
+
+        .hero-content {
+            align-items: center;
+            text-align: center;
+        }
+
+        .hero-buttons {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            width: 100%;
+        }
+
+    }
+
+
+
+@media (max-width: 576px) {
+
+    .hero {
+        padding: 40px 5%;
+        gap: 30px;
+    }
+
+    .hero-content h1 {
+        font-size: 36px;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+    }
+
+}
+
+
+
+/* RESPONSIVE PROJECTS SECTION */
+
+@media (max-width: 992px) {
+
+    .projects-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    .projects {
+        padding: 60px 5%;
+    }
+
+    .projects-container {
+        grid-template-columns: 1fr;
+    }
+
+    .project-card {
+        width: 100%;
+    }
+
+}
+
+
+
+
+/* RESPONSIVE ABOUT & SKILLS */
+
+@media (max-width: 992px) {
+
+    .about-content {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .about-text,
+    .about-info {
+        width: 100%;
+    }
+
+    .skills-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    .about,
+    .skills {
+        padding: 60px 5%;
+    }
+
+    .skills-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+
+/* RESPONSIVE RESEARCH & EDUCATION */
+
+@media (max-width: 992px) {
+
+    .research-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .journey-card {
+        width: 100%;
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    .research {
+        padding: 60px 5%;
+    }
+
+    .journey-card {
+        padding: 25px 20px;
+    }
+
+    .journey-item h4 {
+        font-size: 17px;
+    }
+
+    .journey-item h5 {
+        font-size: 14px;
+    }
+
+    .journey-item p {
+        font-size: 14px;
+    }
+
+}
+
+
+/* RESPONSIVE CONTACT & FOOTER */
+
+@media (max-width: 992px) {
+
+    .contact-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .contact-info,
+    .contact-form-container {
+        width: 100%;
+    }
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 35px;
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    .contact,
+    .footer {
+        padding: 60px 5%;
+    }
+
+    .contact-info h3 {
+        font-size: 24px;
+    }
+
+    .contact-form-container {
+        padding: 25px 20px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .footer-social-links {
+        justify-content: center;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+}
+
+
+
+/* VIEW ALL PROJECTS BUTTON */
+
+.projects-action {
+    display: flex;
+    justify-content: center;
+    margin-top: 45px;
+}
+
+.projects-action button {
+    border: none;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-family: inherit;
+}
+
+.projects-action button i {
+    transition: transform 0.3s ease;
+}
+
+.projects-action button:hover i {
+    transform: translateX(5px);
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 576px) {
+
+    .projects-action {
+        margin-top: 30px;
+    }
+
+}
+
+
+/* HIDE EXTRA PROJECTS */
+
+.project-card:nth-child(n+4) {
+    display: none;
+}
+
+/* SHOW EXTRA PROJECTS */
+
+.project-card.show-project {
+    display: block;
 }
 
